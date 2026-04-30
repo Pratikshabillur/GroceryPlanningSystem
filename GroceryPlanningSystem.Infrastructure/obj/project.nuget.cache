@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "UcWzvyPlh4o=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Infrastructure\\GroceryPlanningSystem.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\cw\\.nuget\\packages\\bcrypt.net-next\\4.1.0\\bcrypt.net-next.4.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}

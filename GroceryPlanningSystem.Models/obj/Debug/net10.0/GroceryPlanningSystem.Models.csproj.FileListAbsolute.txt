@@ -1,0 +1,11 @@
+C:\Users\cw\Downloads\HCL Traing(practise)\GroceryPlanningSystem\GroceryPlanningSystem.Models\bin\Debug\net10.0\GroceryPlanningSystem.Models.deps.json
+C:\Users\cw\Downloads\HCL Traing(practise)\GroceryPlanningSystem\GroceryPlanningSystem.Models\bin\Debug\net10.0\GroceryPlanningSystem.Models.dll
+C:\Users\cw\Downloads\HCL Traing(practise)\GroceryPlanningSystem\GroceryPlanningSystem.Models\bin\Debug\net10.0\GroceryPlanningSystem.Models.pdb
+C:\Users\cw\Downloads\HCL Traing(practise)\GroceryPlanningSystem\GroceryPlanningSystem.Models\obj\Debug\net10.0\GroceryPlanningSystem.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cw\Downloads\HCL Traing(practise)\GroceryPlanningSystem\GroceryPlanningSystem.Models\obj\Debug\net10.0\GroceryPlanningSystem.Models.AssemblyInfoInputs.cache
+C:\Users\cw\Downloads\HCL Traing(practise)\GroceryPlanningSystem\GroceryPlanningSystem.Models\obj\Debug\net10.0\GroceryPlanningSystem.Models.AssemblyInfo.cs
+C:\Users\cw\Downloads\HCL Traing(practise)\GroceryPlanningSystem\GroceryPlanningSystem.Models\obj\Debug\net10.0\GroceryPlanningSystem.Models.csproj.CoreCompileInputs.cache
+C:\Users\cw\Downloads\HCL Traing(practise)\GroceryPlanningSystem\GroceryPlanningSystem.Models\obj\Debug\net10.0\GroceryPlanningSystem.Models.dll
+C:\Users\cw\Downloads\HCL Traing(practise)\GroceryPlanningSystem\GroceryPlanningSystem.Models\obj\Debug\net10.0\refint\GroceryPlanningSystem.Models.dll
+C:\Users\cw\Downloads\HCL Traing(practise)\GroceryPlanningSystem\GroceryPlanningSystem.Models\obj\Debug\net10.0\GroceryPlanningSystem.Models.pdb
+C:\Users\cw\Downloads\HCL Traing(practise)\GroceryPlanningSystem\GroceryPlanningSystem.Models\obj\Debug\net10.0\ref\GroceryPlanningSystem.Models.dll

@@ -1,0 +1,821 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1D48E6C7-1598-EC47-BA67-75D8B78DC9D8}|GroceryPlanningSystem\\GroceryPlanningSystem.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D48E6C7-1598-EC47-BA67-75D8B78DC9D8}|GroceryPlanningSystem\\GroceryPlanningSystem.csproj|solutionrelative:groceryplanningsystem\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B034DFF-45AB-966D-A979-3E3AC9AE62F1}|GroceryPlanningSystem.Data\\GroceryPlanningSystem.Data.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.data\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B034DFF-45AB-966D-A979-3E3AC9AE62F1}|GroceryPlanningSystem.Data\\GroceryPlanningSystem.Data.csproj|solutionrelative:groceryplanningsystem.data\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.models\\entities\\dish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|solutionrelative:groceryplanningsystem.models\\entities\\dish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|solutionrelative:groceryplanningsystem.models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.models\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|solutionrelative:groceryplanningsystem.models\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.models\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|solutionrelative:groceryplanningsystem.models\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B034DFF-45AB-966D-A979-3E3AC9AE62F1}|GroceryPlanningSystem.Data\\GroceryPlanningSystem.Data.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B034DFF-45AB-966D-A979-3E3AC9AE62F1}|GroceryPlanningSystem.Data\\GroceryPlanningSystem.Data.csproj|solutionrelative:groceryplanningsystem.data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D48E6C7-1598-EC47-BA67-75D8B78DC9D8}|GroceryPlanningSystem\\GroceryPlanningSystem.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D48E6C7-1598-EC47-BA67-75D8B78DC9D8}|GroceryPlanningSystem\\GroceryPlanningSystem.csproj|solutionrelative:groceryplanningsystem\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.models\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|solutionrelative:groceryplanningsystem.models\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D48E6C7-1598-EC47-BA67-75D8B78DC9D8}|GroceryPlanningSystem\\GroceryPlanningSystem.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem\\controllers\\plancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D48E6C7-1598-EC47-BA67-75D8B78DC9D8}|GroceryPlanningSystem\\GroceryPlanningSystem.csproj|solutionrelative:groceryplanningsystem\\controllers\\plancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D48E6C7-1598-EC47-BA67-75D8B78DC9D8}|GroceryPlanningSystem\\GroceryPlanningSystem.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D48E6C7-1598-EC47-BA67-75D8B78DC9D8}|GroceryPlanningSystem\\GroceryPlanningSystem.csproj|solutionrelative:groceryplanningsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D48E6C7-1598-EC47-BA67-75D8B78DC9D8}|GroceryPlanningSystem\\GroceryPlanningSystem.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem\\groceryplanningsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1D48E6C7-1598-EC47-BA67-75D8B78DC9D8}|GroceryPlanningSystem\\GroceryPlanningSystem.csproj|solutionrelative:groceryplanningsystem\\groceryplanningsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56E64C1E-FEEB-74EF-619F-473C0D1ECBFD}|GroceryPlanningSystem.Services\\GroceryPlanningSystem.Services.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.services\\implementations\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56E64C1E-FEEB-74EF-619F-473C0D1ECBFD}|GroceryPlanningSystem.Services\\GroceryPlanningSystem.Services.csproj|solutionrelative:groceryplanningsystem.services\\implementations\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.models\\entities\\groceryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|solutionrelative:groceryplanningsystem.models\\entities\\groceryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D48E6C7-1598-EC47-BA67-75D8B78DC9D8}|GroceryPlanningSystem\\GroceryPlanningSystem.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1D48E6C7-1598-EC47-BA67-75D8B78DC9D8}|GroceryPlanningSystem\\GroceryPlanningSystem.csproj|solutionrelative:groceryplanningsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.models\\dtos\\planresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|solutionrelative:groceryplanningsystem.models\\dtos\\planresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.models\\dtos\\dishdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|solutionrelative:groceryplanningsystem.models\\dtos\\dishdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.models\\dtos\\categorywithdishesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|solutionrelative:groceryplanningsystem.models\\dtos\\categorywithdishesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.models\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|solutionrelative:groceryplanningsystem.models\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.models\\groceryplanningsystem.models.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|solutionrelative:groceryplanningsystem.models\\groceryplanningsystem.models.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D48E6C7-1598-EC47-BA67-75D8B78DC9D8}|GroceryPlanningSystem\\GroceryPlanningSystem.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D48E6C7-1598-EC47-BA67-75D8B78DC9D8}|GroceryPlanningSystem\\GroceryPlanningSystem.csproj|solutionrelative:groceryplanningsystem\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A695DE26-B94D-DB82-C6AB-EB749865A87B}|GroceryPlanningSystem.Tests\\GroceryPlanningSystem.Tests.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.tests\\services\\categoryservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A695DE26-B94D-DB82-C6AB-EB749865A87B}|GroceryPlanningSystem.Tests\\GroceryPlanningSystem.Tests.csproj|solutionrelative:groceryplanningsystem.tests\\services\\categoryservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A695DE26-B94D-DB82-C6AB-EB749865A87B}|GroceryPlanningSystem.Tests\\GroceryPlanningSystem.Tests.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.tests\\repositories\\categoryrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A695DE26-B94D-DB82-C6AB-EB749865A87B}|GroceryPlanningSystem.Tests\\GroceryPlanningSystem.Tests.csproj|solutionrelative:groceryplanningsystem.tests\\repositories\\categoryrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A695DE26-B94D-DB82-C6AB-EB749865A87B}|GroceryPlanningSystem.Tests\\GroceryPlanningSystem.Tests.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.tests\\controllers\\categorycontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A695DE26-B94D-DB82-C6AB-EB749865A87B}|GroceryPlanningSystem.Tests\\GroceryPlanningSystem.Tests.csproj|solutionrelative:groceryplanningsystem.tests\\controllers\\categorycontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56E64C1E-FEEB-74EF-619F-473C0D1ECBFD}|GroceryPlanningSystem.Services\\GroceryPlanningSystem.Services.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56E64C1E-FEEB-74EF-619F-473C0D1ECBFD}|GroceryPlanningSystem.Services\\GroceryPlanningSystem.Services.csproj|solutionrelative:groceryplanningsystem.services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB996BF2-26D4-0A39-6C09-384D089856E3}|GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.repositories\\implementations\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB996BF2-26D4-0A39-6C09-384D089856E3}|GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj|solutionrelative:groceryplanningsystem.repositories\\implementations\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB996BF2-26D4-0A39-6C09-384D089856E3}|GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.repositories\\interfaces\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB996BF2-26D4-0A39-6C09-384D089856E3}|GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj|solutionrelative:groceryplanningsystem.repositories\\interfaces\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56E64C1E-FEEB-74EF-619F-473C0D1ECBFD}|GroceryPlanningSystem.Services\\GroceryPlanningSystem.Services.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.services\\implementations\\planservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56E64C1E-FEEB-74EF-619F-473C0D1ECBFD}|GroceryPlanningSystem.Services\\GroceryPlanningSystem.Services.csproj|solutionrelative:groceryplanningsystem.services\\implementations\\planservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56E64C1E-FEEB-74EF-619F-473C0D1ECBFD}|GroceryPlanningSystem.Services\\GroceryPlanningSystem.Services.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.services\\interfaces\\iplanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56E64C1E-FEEB-74EF-619F-473C0D1ECBFD}|GroceryPlanningSystem.Services\\GroceryPlanningSystem.Services.csproj|solutionrelative:groceryplanningsystem.services\\interfaces\\iplanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB996BF2-26D4-0A39-6C09-384D089856E3}|GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.repositories\\interfaces\\igroceryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB996BF2-26D4-0A39-6C09-384D089856E3}|GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj|solutionrelative:groceryplanningsystem.repositories\\interfaces\\igroceryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB996BF2-26D4-0A39-6C09-384D089856E3}|GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.repositories\\interfaces\\iplanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB996BF2-26D4-0A39-6C09-384D089856E3}|GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj|solutionrelative:groceryplanningsystem.repositories\\interfaces\\iplanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB996BF2-26D4-0A39-6C09-384D089856E3}|GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.repositories\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB996BF2-26D4-0A39-6C09-384D089856E3}|GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj|solutionrelative:groceryplanningsystem.repositories\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB996BF2-26D4-0A39-6C09-384D089856E3}|GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.repositories\\implementations\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB996BF2-26D4-0A39-6C09-384D089856E3}|GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj|solutionrelative:groceryplanningsystem.repositories\\implementations\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB996BF2-26D4-0A39-6C09-384D089856E3}|GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.repositories\\groceryplanningsystem.repositories.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FB996BF2-26D4-0A39-6C09-384D089856E3}|GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj|solutionrelative:groceryplanningsystem.repositories\\groceryplanningsystem.repositories.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.models\\entities\\plan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|solutionrelative:groceryplanningsystem.models\\entities\\plan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B034DFF-45AB-966D-A979-3E3AC9AE62F1}|GroceryPlanningSystem.Data\\GroceryPlanningSystem.Data.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.data\\migrations\\20260417191457_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B034DFF-45AB-966D-A979-3E3AC9AE62F1}|GroceryPlanningSystem.Data\\GroceryPlanningSystem.Data.csproj|solutionrelative:groceryplanningsystem.data\\migrations\\20260417191457_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.models\\entities\\dishgrocery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|solutionrelative:groceryplanningsystem.models\\entities\\dishgrocery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.models\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|solutionrelative:groceryplanningsystem.models\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A695DE26-B94D-DB82-C6AB-EB749865A87B}|GroceryPlanningSystem.Tests\\GroceryPlanningSystem.Tests.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.tests\\groceryplanningsystem.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A695DE26-B94D-DB82-C6AB-EB749865A87B}|GroceryPlanningSystem.Tests\\GroceryPlanningSystem.Tests.csproj|solutionrelative:groceryplanningsystem.tests\\groceryplanningsystem.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B034DFF-45AB-966D-A979-3E3AC9AE62F1}|GroceryPlanningSystem.Data\\GroceryPlanningSystem.Data.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.data\\groceryplanningsystem.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8B034DFF-45AB-966D-A979-3E3AC9AE62F1}|GroceryPlanningSystem.Data\\GroceryPlanningSystem.Data.csproj|solutionrelative:groceryplanningsystem.data\\groceryplanningsystem.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56E64C1E-FEEB-74EF-619F-473C0D1ECBFD}|GroceryPlanningSystem.Services\\GroceryPlanningSystem.Services.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.services\\groceryplanningsystem.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{56E64C1E-FEEB-74EF-619F-473C0D1ECBFD}|GroceryPlanningSystem.Services\\GroceryPlanningSystem.Services.csproj|solutionrelative:groceryplanningsystem.services\\groceryplanningsystem.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB996BF2-26D4-0A39-6C09-384D089856E3}|GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.repositories\\implementations\\planrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB996BF2-26D4-0A39-6C09-384D089856E3}|GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj|solutionrelative:groceryplanningsystem.repositories\\implementations\\planrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB996BF2-26D4-0A39-6C09-384D089856E3}|GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.repositories\\implementations\\groceryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB996BF2-26D4-0A39-6C09-384D089856E3}|GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj|solutionrelative:groceryplanningsystem.repositories\\implementations\\groceryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D48E6C7-1598-EC47-BA67-75D8B78DC9D8}|GroceryPlanningSystem\\GroceryPlanningSystem.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem\\groceryplanningsystem.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{1D48E6C7-1598-EC47-BA67-75D8B78DC9D8}|GroceryPlanningSystem\\GroceryPlanningSystem.csproj|solutionrelative:groceryplanningsystem\\groceryplanningsystem.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.models\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|solutionrelative:groceryplanningsystem.models\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A695DE26-B94D-DB82-C6AB-EB749865A87B}|GroceryPlanningSystem.Tests\\GroceryPlanningSystem.Tests.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.tests\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A695DE26-B94D-DB82-C6AB-EB749865A87B}|GroceryPlanningSystem.Tests\\GroceryPlanningSystem.Tests.csproj|solutionrelative:groceryplanningsystem.tests\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56E64C1E-FEEB-74EF-619F-473C0D1ECBFD}|GroceryPlanningSystem.Services\\GroceryPlanningSystem.Services.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.services\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56E64C1E-FEEB-74EF-619F-473C0D1ECBFD}|GroceryPlanningSystem.Services\\GroceryPlanningSystem.Services.csproj|solutionrelative:groceryplanningsystem.services\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB996BF2-26D4-0A39-6C09-384D089856E3}|GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.repositories\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB996BF2-26D4-0A39-6C09-384D089856E3}|GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj|solutionrelative:groceryplanningsystem.repositories\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|c:\\users\\cw\\downloads\\hcl traing(practise)\\groceryplanningsystem\\groceryplanningsystem.models\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91AECEA4-9833-EE76-8F51-69DC496D4073}|GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj|solutionrelative:groceryplanningsystem.models\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Models\\DTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Models\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T05:23:39.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem\\Controllers\\UserController.cs",
+              "RelativeToolTip": "GroceryPlanningSystem\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAowBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:42:53.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Data\\Program.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Data\\Program.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Data\\Program.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Data\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:18:16.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\DTOs\\UserDTO.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Models\\DTOs\\UserDTO.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\DTOs\\UserDTO.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Models\\DTOs\\UserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:36:36.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Models\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\Entities\\User.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Models\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:29:36.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dish.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\Entities\\Dish.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Models\\Entities\\Dish.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\Entities\\Dish.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Models\\Entities\\Dish.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:32:33.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "GroceryPlanningSystem\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:47:52.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\DTOs\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Models\\DTOs\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\DTOs\\LoginDTO.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Models\\DTOs\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T05:15:24.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAowDsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:27:48.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PlanController.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem\\Controllers\\PlanController.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem\\Controllers\\PlanController.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem\\Controllers\\PlanController.cs",
+              "RelativeToolTip": "GroceryPlanningSystem\\Controllers\\PlanController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:42:13.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PlanResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\DTOs\\PlanResponseDTO.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Models\\DTOs\\PlanResponseDTO.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\DTOs\\PlanResponseDTO.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Models\\DTOs\\PlanResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:37:30.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GroceryPlanningSystem.csproj",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem\\GroceryPlanningSystem.csproj",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem\\GroceryPlanningSystem.csproj",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem\\GroceryPlanningSystem.csproj",
+              "RelativeToolTip": "GroceryPlanningSystem\\GroceryPlanningSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwCUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-17T15:43:40.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem\\Program.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem\\Program.cs",
+              "RelativeToolTip": "GroceryPlanningSystem\\Program.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAwwI8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:21:01.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem\\appsettings.json",
+              "RelativeToolTip": "GroceryPlanningSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-17T15:41:36.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GroceryItem.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\Entities\\GroceryItem.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Models\\Entities\\GroceryItem.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\Entities\\GroceryItem.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Models\\Entities\\GroceryItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:34:10.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Services\\Implementations\\CategoryService.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Services\\Implementations\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Services\\Implementations\\CategoryService.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Services\\Implementations\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:18:29.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DishDto.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\DTOs\\DishDto.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Models\\DTOs\\DishDto.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\DTOs\\DishDto.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Models\\DTOs\\DishDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T19:58:18.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CategoryWithDishesDto.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\DTOs\\CategoryWithDishesDto.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Models\\DTOs\\CategoryWithDishesDto.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\DTOs\\CategoryWithDishesDto.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Models\\DTOs\\CategoryWithDishesDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T19:57:44.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CategoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\DTOs\\CategoryDto.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Models\\DTOs\\CategoryDto.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\DTOs\\CategoryDto.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Models\\DTOs\\CategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T20:19:55.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GroceryPlanningSystem.Models.csproj",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj",
+              "RelativeToolTip": "GroceryPlanningSystem.Models\\GroceryPlanningSystem.Models.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-17T18:49:08.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CategoryControllerTests.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Tests\\Controllers\\CategoryControllerTests.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Tests\\Controllers\\CategoryControllerTests.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Tests\\Controllers\\CategoryControllerTests.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Tests\\Controllers\\CategoryControllerTests.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAADwvygAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T18:32:27.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "GroceryPlanningSystem\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:41:34.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CategoryServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Tests\\Services\\CategoryServiceTests.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Tests\\Services\\CategoryServiceTests.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Tests\\Services\\CategoryServiceTests.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Tests\\Services\\CategoryServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T18:28:28.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CategoryRepositoryTests.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Tests\\Repositories\\CategoryRepositoryTests.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Tests\\Repositories\\CategoryRepositoryTests.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Tests\\Repositories\\CategoryRepositoryTests.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Tests\\Repositories\\CategoryRepositoryTests.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T18:28:49.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Services\\Interfaces\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Services\\Interfaces\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Services\\Interfaces\\ICategoryService.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Services\\Interfaces\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:18:05.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Repositories\\Implementations\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Repositories\\Implementations\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Repositories\\Implementations\\CategoryRepository.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Repositories\\Implementations\\CategoryRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAIwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T16:01:59.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Repositories\\Interfaces\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Repositories\\Interfaces\\ICategoryRepository.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Repositories\\Interfaces\\ICategoryRepository.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Repositories\\Interfaces\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T16:11:36.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PlanService.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Services\\Implementations\\PlanService.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Services\\Implementations\\PlanService.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Services\\Implementations\\PlanService.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Services\\Implementations\\PlanService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:19:17.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IPlanService.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Services\\Interfaces\\IPlanService.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Services\\Interfaces\\IPlanService.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Services\\Interfaces\\IPlanService.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Services\\Interfaces\\IPlanService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:18:56.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IGroceryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Repositories\\Interfaces\\IGroceryRepository.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Repositories\\Interfaces\\IGroceryRepository.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Repositories\\Interfaces\\IGroceryRepository.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Repositories\\Interfaces\\IGroceryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:59:11.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IPlanRepository.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Repositories\\Interfaces\\IPlanRepository.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Repositories\\Interfaces\\IPlanRepository.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Repositories\\Interfaces\\IPlanRepository.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Repositories\\Interfaces\\IPlanRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T16:04:09.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Repositories\\Interfaces\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Repositories\\Interfaces\\IGenericRepository.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Repositories\\Interfaces\\IGenericRepository.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Repositories\\Interfaces\\IGenericRepository.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA3wDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:14:21.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Repositories\\Implementations\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Repositories\\Implementations\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Repositories\\Implementations\\GenericRepository.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Repositories\\Implementations\\GenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T17:13:52.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "GroceryPlanningSystem.Repositories.csproj",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj",
+              "RelativeToolTip": "GroceryPlanningSystem.Repositories\\GroceryPlanningSystem.Repositories.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-17T16:05:13.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Plan.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\Entities\\Plan.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Models\\Entities\\Plan.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\Entities\\Plan.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Models\\Entities\\Plan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:35:52.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20260417191457_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Data\\Migrations\\20260417191457_InitialCreate.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Data\\Migrations\\20260417191457_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Data\\Migrations\\20260417191457_InitialCreate.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Data\\Migrations\\20260417191457_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T19:14:58.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DishGrocery.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\Entities\\DishGrocery.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Models\\Entities\\DishGrocery.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\Entities\\DishGrocery.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Models\\Entities\\DishGrocery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:35:06.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\Entities\\Role.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Models\\Entities\\Role.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\Entities\\Role.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Models\\Entities\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:30:50.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "GroceryPlanningSystem.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Tests\\GroceryPlanningSystem.Tests.csproj",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Tests\\GroceryPlanningSystem.Tests.csproj",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Tests\\GroceryPlanningSystem.Tests.csproj",
+              "RelativeToolTip": "GroceryPlanningSystem.Tests\\GroceryPlanningSystem.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-17T15:25:31.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "GroceryPlanningSystem.Data.csproj",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Data\\GroceryPlanningSystem.Data.csproj",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Data\\GroceryPlanningSystem.Data.csproj",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Data\\GroceryPlanningSystem.Data.csproj",
+              "RelativeToolTip": "GroceryPlanningSystem.Data\\GroceryPlanningSystem.Data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-17T15:21:09.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "GroceryPlanningSystem.Services.csproj",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Services\\GroceryPlanningSystem.Services.csproj",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Services\\GroceryPlanningSystem.Services.csproj",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Services\\GroceryPlanningSystem.Services.csproj",
+              "RelativeToolTip": "GroceryPlanningSystem.Services\\GroceryPlanningSystem.Services.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-17T17:17:05.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "PlanRepository.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Repositories\\Implementations\\PlanRepository.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Repositories\\Implementations\\PlanRepository.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Repositories\\Implementations\\PlanRepository.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Repositories\\Implementations\\PlanRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T16:04:41.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "GroceryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Repositories\\Implementations\\GroceryRepository.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Repositories\\Implementations\\GroceryRepository.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Repositories\\Implementations\\GroceryRepository.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Repositories\\Implementations\\GroceryRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAgwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T16:03:27.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "GroceryPlanningSystem.http",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem\\GroceryPlanningSystem.http",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem\\GroceryPlanningSystem.http",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem\\GroceryPlanningSystem.http",
+              "RelativeToolTip": "GroceryPlanningSystem\\GroceryPlanningSystem.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-04-17T15:41:59.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Models\\Entities\\Category.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\Entities\\Category.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Models\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:31:34.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Tests\\Class1.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Tests\\Class1.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Tests\\Class1.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Tests\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:19:59.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Services\\Class1.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Services\\Class1.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Services\\Class1.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Services\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:19:07.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Repositories\\Class1.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Repositories\\Class1.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Repositories\\Class1.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Repositories\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:18:41.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\Class1.cs",
+              "RelativeDocumentMoniker": "GroceryPlanningSystem.Models\\Class1.cs",
+              "ToolTip": "C:\\Users\\cw\\Downloads\\HCL Traing(practise)\\GroceryPlanningSystem\\GroceryPlanningSystem.Models\\Class1.cs",
+              "RelativeToolTip": "GroceryPlanningSystem.Models\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:17:49.352Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

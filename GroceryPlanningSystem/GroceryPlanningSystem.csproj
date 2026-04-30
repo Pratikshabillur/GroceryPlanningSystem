@@ -1,0 +1,38 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Asp.Versioning.Mvc" Version="8.1.1" />
+		<PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.6" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.6">
+		  <PrivateAssets>all</PrivateAssets>
+		  <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+
+		<!-- ❌ REMOVED: Microsoft.AspNetCore.OpenApi (causes conflict) -->
+
+		<PackageReference Include="Microsoft.IdentityModel.Tokens" Version="8.17.0" />
+
+		<!-- ✅ KEEP ONLY ONE Swagger -->
+		<PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+
+		<!-- ❌ REMOVED: Swashbuckle.AspNetCore.SwaggerGen (duplicate/conflict) -->
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\GroceryPlanningSystem.Data\GroceryPlanningSystem.Data.csproj" />
+
+		<!-- ⚠️ Keep only if this project actually exists -->
+		<!-- <ProjectReference Include="..\GroceryPlanningSystem.Infrastructure\GroceryPlanningSystem.Infrastructure.csproj" /> -->
+
+		<ProjectReference Include="..\GroceryPlanningSystem.Repositories\GroceryPlanningSystem.Repositories.csproj" />
+		<ProjectReference Include="..\GroceryPlanningSystem.Services\GroceryPlanningSystem.Services.csproj" />
+
+		<!-- ❌ REMOVE test reference -->
+		<!-- <ProjectReference Include="..\GroceryPlanningSystem.Tests\GroceryPlanningSystem.Tests.csproj" /> -->
+	</ItemGroup>
+</Project>

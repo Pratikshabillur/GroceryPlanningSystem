@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="GroceryPlanningSystem.Data/GroceryPlanningSystem.Data.csproj" />
+  <Project Path="GroceryPlanningSystem.Models/GroceryPlanningSystem.Models.csproj" />
+  <Project Path="GroceryPlanningSystem.Repositories/GroceryPlanningSystem.Repositories.csproj" />
+  <Project Path="GroceryPlanningSystem.Services/GroceryPlanningSystem.Services.csproj" />
+  <Project Path="GroceryPlanningSystem.Tests/GroceryPlanningSystem.Tests.csproj" />
+  <Project Path="GroceryPlanningSystem/GroceryPlanningSystem.csproj" />
+</Solution>
